@@ -1,4 +1,4 @@
-## ContextMenu
+
 You can attach right click context menus to any GUIElement by using the .contextMenu property.
 ### Example:
 ```javascript
