@@ -1,4 +1,4 @@
-## Tooltips
+
 You can attach tooltips to any GUIElement by using the .tooltip property. You can choose which event should trigger the tooltip too. You have 2 options:
 
 - When you mouse over an element (ElementHover event)
