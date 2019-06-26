@@ -69,3 +69,5 @@ UI.Editbox({
 	tooltip = "HELLO"
 })
 ```
+![](http://i65.tinypic.com/14cusfq.gif)
+This will by default use the hover event.
