@@ -1,4 +1,3 @@
-## Canvas
 
 The canvas has the exact same properties as the default GUICanvas but adds other new properties and functions aswell. 
 
