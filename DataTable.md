@@ -1,4 +1,4 @@
-## DataTable
+
 ### Features
 -  Pagination
 -  Automatic column and row resizing
