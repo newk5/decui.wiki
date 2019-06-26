@@ -1,4 +1,3 @@
-## TabView
 
 A tabview is a collection of tabs. Each tab has 2 properties: .title and .content. The title is the tab header label and the content is an array of GUIElements/components which are the content that will be shown for each tab.
 
