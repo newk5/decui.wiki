@@ -55,4 +55,4 @@ The canvas has the exact same properties as the default GUICanvas but adds other
         ]
     })
 ```
-![](https://camo.githubusercontent.com/8db40e9bda2cb47e1b00b1fa8361cbebbab6e4eb/687474703a2f2f6936332e74696e797069632e636f6d2f32696c627463312e676966)
+![](https://i.imgur.com/5l3gbAs.gif)
