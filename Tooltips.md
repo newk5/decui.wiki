@@ -37,7 +37,7 @@ UI.Editbox({
 	}
 })
 ```
-![](http://i63.tinypic.com/2qmdu14.gif)
+![](https://imgur.com/CJCF3yb.gif)
 
 If you change the event from "focus" to "hover" the tooltip will show when you hover over the editbox instead of when you focus it:
 ```javascript
@@ -57,7 +57,7 @@ UI.Editbox({
 	}
 })
 ```
-![](http://i63.tinypic.com/9lfr81.gif)
+![](https://imgur.com/FQZyHnU.gif)
 
 You can also use a simplified version of the tooltip if you don't need to specify the label settings or the event, direction and color settings:
 
@@ -69,5 +69,5 @@ UI.Editbox({
 	tooltip = "HELLO"
 })
 ```
-![](http://i65.tinypic.com/14cusfq.gif)
+![](https://imgur.com/I5CEmIk.gif)
 This will by default use the hover event.
