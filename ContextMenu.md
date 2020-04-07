@@ -32,4 +32,4 @@ UI.Editbox({
 })
 ```
 
-![](http://i68.tinypic.com/zjbfnm.gif)
+![](https://imgur.com/w8hCG3o.gif)
