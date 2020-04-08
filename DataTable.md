@@ -26,6 +26,7 @@
 .addRow(row) - function
 .removeRow(row) - function
 .setPage(integer pageIndex) - function
+.removeRowBorders() - function
 ```
 ### Styling
 You can style the DataTable by creating a style table and passing it to the .style property when creating the DataTable. Below is an example of a style table and a DataTable using it:
