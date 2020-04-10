@@ -27,6 +27,9 @@
 .removeRow(row) - function
 .setPage(integer pageIndex) - function
 .removeRowBorders() - function
+.changeHeader(oldHeaderText, newHeaderText) - function
+.beforePageChange(oldPage, newPage) - function/event //will be called just before a page is changed
+.afterPageChange(oldPage, newPage) - function/event //will be called just after a page is changed
 ```
 ### Styling
 You can style the DataTable by creating a style table and passing it to the .style property when creating the DataTable. Below is an example of a style table and a DataTable using it:
