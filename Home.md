@@ -27,6 +27,7 @@ These properties and functions are available for all elements
 
 ```javascript
 .id - string  //required during creation
+.ignoreGameResizeAutoAdjust - boolean //makes it so that when the game is resized, all the the automatic adjustments and alignments applied by DecUI are not applied to this element when this is set to "true"
 .align - string // ex: center, left, right (check the alignment page to see the available alignment options)
 .click() - function // will call whatever function is attached to the .onClick property
 .realign() - function //aligns the element according to what's specified on the .align property
@@ -46,7 +47,8 @@ These properties and functions are available for all elements
 .hidden - boolean // returns true when hidden
 .fadeIn() - function
 .fadeOut() - function
-.postConstruct() - function // called after the element is created
+.postConstruct() - function/event // called after the element is created
+.preDestroy() - function/event //called before the element is destroyed
 .contextMenu - table // creates a right click context menu for this element. check the context menu page for more information
 .tooltip - string or table //check the tooltip page for more information
 ```
@@ -69,5 +71,8 @@ There's more properties and functions not shown here that are element specific, 
 - UI.DataTable
 - UI.ComboBox
 - UI.TabView
+- UI.Grid
+- UI.Notification
+- UI.Circle
  
  In addition to these components, tooltip and right click context menu support has been added, which can be attached to any element using the .tooltip and the .contextMenu property, check the tooltip and the contextMenu page for more information on how to use them.
