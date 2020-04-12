@@ -23,7 +23,7 @@ UI.Label("newLabelID")
 All the of existing GUIElement properties referred on the VCMP wiki still work for the GUIElements created with DecUI but many other new properties and functions have also been added.
 
 ## New global properties and functions
-These properties and functions are available for all elements
+These properties and functions are available for all elements and components
 
 ```javascript
 .id - string  //required during creation
