@@ -1,4 +1,4 @@
-GUILabels in DecUI work exactly the same way they work when not using DecUI. However, when a using labels with automatic wrapping enabled (wrap = true), every time you want to change a property value, you must use the .set(field,value) function instead of accessing the properties directly. For example, instead of doing: `label.FontSize = 12;` you do: `label.set("FontSize",12);` instead. You have to do this for every property you want to change (`.FontSize`, `.Text`, `.TextColour`, etc.. )
+GUILabels in DecUI work exactly the same way they work when not using DecUI. However, when using labels with automatic wrapping enabled (wrap = true), every time you want to change a property value, you must use the .set(field,value) function instead of accessing the properties directly. For example, instead of doing: `label.FontSize = 12;` you do: `label.set("FontSize",12);` instead. You have to do this for every property you want to change (`.FontSize`, `.Text`, `.TextColour`, etc.. )
 
 To create a label using automatic wrapping you do the following:
 
