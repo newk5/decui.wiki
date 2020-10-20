@@ -1,4 +1,3 @@
-# State Management
 
 The state of your GUI is usually dependant on the state and values of your variables. When your code grows, it can become hard to manage all your different variables and keep your GUI in sync with the values of your variables. For example, if you have a score variable that receives its value from the server every few minutes and you want to show that on the screen with a label, you would need to have some code like:
 
