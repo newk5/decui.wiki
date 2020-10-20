@@ -41,3 +41,54 @@ UI.Label({
 UI.setData("score", 1);
 ```
 When you change the value of a variable using an update operador (like UI.setData...) DecUI will check if this "score" variable is binded to any GUIElement, and if it is, it will change that GUIElement too. In the example above, the .Text property of the "scoreLabel" we created will be changed to "1" too because we binded the label to the "score" variable.
+
+## Accessing your variable
+To access a variable inside the data store you use:
+```javascript
+local value= UI.getData("score");
+```
+You can access nested fields inside a table with dotted notation
+```javascript
+local value= UI.getData("aTableVar.data");
+```
+There's currently 3 read operators you can use:
+- [x] `UI.getData(<key>)` - _returns data_
+- [x] `UI.indexOfData(<key>, <item>)` - _returns the index of `<item>` in the array_ 
+- [x] `UI.eachData(<key>, <function(item)> )` - _iterates array and calls `<function(item)>` for each item in the array_
+
+The "key" is your variable name inside the data store.
+
+## Updating your variable
+
+The most common way to update your data would be with the .setData operator:
+```javascript
+UI.setData("score", 1);
+```
+At the moment there's a total of 5 update operators
+- [x] `UI.setData(<key>, <value>)` - _sets/replaces value_
+- [x] `UI.pushData(<key>, <value>)` - _pushes `<value>` to the end of the array_
+- [x] `UI.popData(<key>, (optional) <position> )` - _removes the first element of the array if `<position>` is not specified, otherwise remove the element on the specified position_
+- [x] `UI.incData(<key>, (optional) <amount>)` - _increments by 1 if ` <amount>` is not specified, otherwise, increments by the amount specified_
+- [x] `UI.decData(<key>, (optional) <amount>)` - _decrements by 1 if ` <amount>` is not specified, otherwise, decrements by the amount specified_
+
+## Subscribing to events
+There's currently 5 change events you can subscribe to:
+- [x] _onChange(oldValue, newValue)_ - When a value is changed
+- [x] _onPush(valueAdded)_ - When an array is added to
+- [x] _onPop(valueRemoved)_ - When an array value is removed
+- [x] _onIncrement(increasedAmount)_ - When a value is incremented
+- [x] _onDecrement(decreasedAmount)_ - When a value is decremented
+
+You can subscribe to them like this:
+```javascript
+UI.Subscribe("score", {
+    onChange(oldValue, newValue) {
+    
+    }
+    onIncrement(increasedAmount) {
+    
+    }
+
+});
+```
+You can subscribe to all 5 events at once if you wish. However keep in mind that the onPop and onPush events are only for arrays and the onIncrement and onDecrement events are only for integers and floats.
