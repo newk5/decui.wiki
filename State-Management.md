@@ -92,3 +92,15 @@ UI.Subscribe("score", {
 });
 ```
 You can subscribe to all 5 events at once if you wish. However keep in mind that the onPop and onPush events are only for arrays and the onIncrement and onDecrement events are only for integers and floats.
+
+## Suported elements and components 
+
+- [x] GUILabels
+- [x] GUIEditboxes
+- [x] GUIListboxes
+- [x] GUICheckboxes
+- [x] GUIProgressBars
+- [x] GUIButton
+- [x] Comboboxes
+- [x] Datatables
+- [x] Memoboxes
