@@ -84,7 +84,7 @@ You can subscribe to them like this:
 UI.Subscribe("score", {
     onChange(oldValue, newValue) {
     
-    }
+    },
     onIncrement(increasedAmount) {
     
     }
