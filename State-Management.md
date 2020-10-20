@@ -82,10 +82,10 @@ There's currently 5 change events you can subscribe to:
 You can subscribe to them like this:
 ```javascript
 UI.Subscribe("score", {
-    onChange(oldValue, newValue) {
+    onChange = function(oldValue, newValue) {
     
     },
-    onIncrement(increasedAmount) {
+    onIncrement = function(increasedAmount) {
     
     }
 
