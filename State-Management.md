@@ -25,6 +25,14 @@ UI.Data({
    anArrayvar =  [ "a", "b", "c" ]
 })
 ```
+You can also insert your variables one by one if you wish using:
+
+```javascript
+UI.newData("score",0);
+UI.newData("anotherVar","hello");
+UI.newData("aTableVar",{ data = 54 });
+```
+
 You should create all your variables inside the data store. DecUI will provide you with methods to mutate this data and even subscribe to various change events.
 
 ### 2. Bind your variable to your GUIElement
