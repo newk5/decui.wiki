@@ -36,8 +36,8 @@ These properties and functions are available for all elements and components
 .destroy() - function //deletes the element (always use this to delete elements instead of nulling them)
 .focus() - function // focuses the element
 .addBorders(borderTable) - function // adds borders, borderTable example:  { color= Colour(255,0,0), size= 5 }
-.removeBorders - function
-.updateBorders - function //this is used to place the borders again (should be used when you manually change an element's position )
+.removeBorders() - function
+.updateBorders() - function //this is used to place the borders again (should be used when you manually change an element's position )
 .hide() - function
 .show() - function   
 .onClick() - function
