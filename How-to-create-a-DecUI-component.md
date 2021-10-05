@@ -123,7 +123,7 @@ function Script::ScriptLoad(){
 
 ![](https://imgur.com/5wcixph.png)
 
-Your component will be treated the same way as other DecUI components, which means you nest it in other components. Things like this are perfectly valid:
+Your component will be treated the same way as other DecUI components, which means you can nest it in other components. Things like this are perfectly valid:
 ```javascript
 UI.Canvas({
    id = "newCanvasID"  
